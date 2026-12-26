@@ -1,6 +1,6 @@
 # Todas las Tiendas · Every Store
 
-**[Español](#español) · [English](#english)** — [Descargar / Download](../../releases/latest)
+**[Español](#español) · [English](#english)** — [Descargar / Download 3.0.0](https://github.com/matiasdelbulla/TodasLasTiendas/raw/main/download/TodasLasTiendas-3.0.0.zip)
 
 Mod para el modo historia de **GTA VI 1.0.2.1 en PC**. / Story mode mod for **GTA VI 1.0.2.1 on PC**.
 
@@ -19,8 +19,8 @@ En cualquier tienda de ropa, cada perchero muestra las prendas que se venden en 
 ### Instalación
 
 1. Respalda tus partidas guardadas y cierra el juego.
-2. Descarga el ZIP desde [Releases](../../releases/latest).
-3. Copia `TodasLasTiendas.dll` y `TodasLasTiendas.ini` a la carpeta `mods`, junto a `vodka.exe` o `larp.exe`.
+2. Descarga [TodasLasTiendas-3.0.0.zip](https://github.com/matiasdelbulla/TodasLasTiendas/raw/main/download/TodasLasTiendas-3.0.0.zip).
+3. De su carpeta `mods`, copia `TodasLasTiendas.dll` y `TodasLasTiendas.ini` a la carpeta `mods`, junto a `vodka.exe` o `larp.exe`.
 4. Si tienes AnyRack, deshabilítalo: este mod lo reemplaza y los dos chocan.
 5. Entra a una tienda de ropa y abre un perchero.
 
@@ -87,8 +87,8 @@ In any clothing store, each rack shows the pieces sold in **every** store of the
 ### Install
 
 1. Back up your saves and close the game.
-2. Download the ZIP from [Releases](../../releases/latest).
-3. Copy `TodasLasTiendas.dll` and `TodasLasTiendas.ini` into the `mods` folder beside `vodka.exe` or `larp.exe`.
+2. Download [TodasLasTiendas-3.0.0.zip](https://github.com/matiasdelbulla/TodasLasTiendas/raw/main/download/TodasLasTiendas-3.0.0.zip).
+3. From its `mods` folder, copy `TodasLasTiendas.dll` and `TodasLasTiendas.ini` into the `mods` folder beside `vodka.exe` or `larp.exe`.
 4. If you have AnyRack, disable it: this mod replaces it and the two conflict.
 5. Walk into a clothing store and open a rack.
 
